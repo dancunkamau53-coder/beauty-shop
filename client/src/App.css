@@ -1,0 +1,399 @@
+.app {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header Styles */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 16px;
+  background: #fafafa;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+}
+
+.header-title {
+  flex: 1;
+  min-width: 200px;
+}
+
+.header-title h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.header-title p {
+  margin: 6px 0 0;
+  color: #555;
+  font-size: 14px;
+}
+
+.btn-logout {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #d32f2f;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-logout:hover {
+  background: #b71c1c;
+}
+
+/* Auth Panel */
+.auth-panel {
+  flex: 1;
+  min-width: 220px;
+}
+
+.auth-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.tab {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: white;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.tab.active {
+  border: 2px solid #6a1b9a;
+  background: #6a1b9a;
+  color: white;
+}
+
+.tab:hover {
+  border-color: #6a1b9a;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #6a1b9a;
+}
+
+.error {
+  color: #d32f2f;
+  margin: 0;
+  font-size: 12px;
+}
+
+.btn-auth {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #6a1b9a;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-auth:hover {
+  background: #4a148c;
+}
+
+/* Products Section */
+.products-section {
+  margin-bottom: 30px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  flex: 1 1 260px;
+  min-width: 220px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.category-select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  min-width: 180px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  padding: 14px;
+  border-radius: 12px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 10px;
+  height: 150px;
+}
+
+.product-card h3 {
+  margin: 10px 0 6px;
+  font-size: 16px;
+}
+
+.category {
+  margin: 6px 0;
+  color: #555;
+  font-size: 13px;
+}
+
+.price {
+  margin: 6px 0;
+  font-weight: bold;
+  color: #6a1b9a;
+  font-size: 16px;
+}
+
+.btn-add-cart {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: none;
+  background: #6a1b9a;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+  margin-top: 8px;
+}
+
+.btn-add-cart:hover {
+  background: #4a148c;
+}
+
+/* Cart Section */
+.cart-section {
+  margin: 30px 0;
+  padding: 20px;
+  border-top: 2px solid #eee;
+}
+
+.cart-section h2 {
+  margin: 0 0 16px 0;
+  font-size: 20px;
+}
+
+.error-message {
+  color: #d32f2f;
+  margin: 10px 0;
+  padding: 10px;
+  background: #ffebee;
+  border-radius: 4px;
+}
+
+.success-message {
+  color: #2e7d32;
+  margin: 10px 0;
+  padding: 10px;
+  background: #e8f5e9;
+  border-radius: 4px;
+}
+
+.empty-cart {
+  color: #555;
+  font-style: italic;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.cart-item {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 10px;
+  background: #f9f9f9;
+}
+
+.item-details {
+  flex: 1;
+  min-width: 150px;
+}
+
+.btn-remove {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+}
+
+.btn-remove:hover {
+  background: #f5f5f5;
+  color: #d32f2f;
+}
+
+.cart-total {
+  margin: 16px 0;
+  font-size: 18px;
+}
+
+.btn-checkout {
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: none;
+  background: #009688;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.btn-checkout:hover {
+  background: #00796b;
+}
+
+/* Orders Section */
+.orders-section {
+  margin-top: 30px;
+  padding: 20px;
+  border-top: 2px solid #eee;
+}
+
+.orders-section h2 {
+  margin: 0 0 16px 0;
+  font-size: 20px;
+}
+
+.orders-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.order-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fff;
+  transition: box-shadow 0.3s;
+}
+
+.order-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.order-card p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.order-id {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.order-status {
+  color: #555;
+  margin-top: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .app {
+    padding: 12px;
+  }
+
+  .header-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+  }
+
+  .product-card {
+    padding: 10px;
+  }
+
+  .product-image {
+    height: 120px;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  .search-input,
+  .category-select {
+    width: 100%;
+  }
+
+  .header-title h1 {
+    font-size: 20px;
+  }
+}
+

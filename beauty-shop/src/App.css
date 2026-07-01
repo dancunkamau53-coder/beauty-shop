@@ -1,0 +1,206 @@
+:root {
+  --primary: #c59b6d;       
+  --text-dark: #4a3e3d;     
+  --text-muted: #7a6e67;
+  --bg-logo: #f5f2eb;       
+  --white: #ffffff;
+  --shadow: 0 4px 15px rgba(74, 62, 61, 0.05);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-logo);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+  background: var(--bg-logo); 
+  border-bottom: 1px solid rgba(197, 155, 109, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-logo img {
+  height: 60px;
+  width: auto;
+  display: block;
+}
+
+.navbar-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  align-items: center;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.cart-link {
+  background: var(--primary);
+  color: var(--white) !important;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #fdfbf7 0%, #f5f2eb 100%);
+}
+
+.hero-title {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+}
+
+.products-section, .cart-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.product-card {
+  background: var(--white);
+  padding: 20px;
+  width: 260px;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.product-name {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.product-price {
+  color: var(--primary);
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.shop-btn {
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 10px 24px;
+  border: none;
+  border-radius: 25px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 100%;
+}
+
+.shop-btn:hover {
+  background-color: #b3885a;
+}
+
+.cart-container {
+  background: var(--white);
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.remove-btn {
+  background: transparent;
+  border: none;
+  color: #e63946;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.cart-total {
+  margin-top: 20px;
+  font-size: 1.4rem;
+}
+
+.whatsapp-btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background-color: #25d366; 
+  color: white;
+  border: none;
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 25px;
+  cursor: pointer;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+}
+
+.whatsapp-btn:hover {
+  background-color: #1ebd57;
+}
+
+.empty-msg {
+  color: var(--text-muted);
+}
+
+.footer {
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid rgba(197, 155, 109, 0.15);
+  color: var(--text-muted);
+}
